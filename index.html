@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <form class="row g-3 p-3 d-flex justify-content-center">
+        <div class="col-auto">
+          <label for="inputPassword2" class="visually-hidden">Password</label>
+          <input
+            type="text"
+            class="form-control"
+            id="phoneName"
+            placeholder="Phone Name"
+            required
+          />
+        </div>
+        <div class="col-auto">
+          <label for="inputPassword2" class="visually-hidden">Password</label>
+          <input
+            type="number"
+            class="form-control"
+            id="phonePrice"
+            placeholder="Phone Price"
+            required
+          />
+        </div>
+        <div class="col-auto">
+          <label for="inputPassword2" class="visually-hidden">Password</label>
+          <input
+            type="number"
+            class="form-control"
+            id="phoneQty"
+            placeholder="Phone Qty"
+            required
+          />
+        </div>
+        <div class="col-auto">
+          <button
+            type="submit"
+            class="newPhone btn btn-success mb-3"
+            onclick="addNewPhone()"
+          >
+            Add New Phone
+          </button>
+        </div>
+      </form>
+      <table class="table table-bordered table-dark">
+        <thead>
+          <tr>
+            <th scope="col">#</th>
+            <th scope="col">Phone Name</th>
+            <th scope="col">Phone Price</th>
+            <th scope="col">Phone Qty</th>
+            <th scope="col">Phone Total</th>
+            <th scope="col">Actions</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div
+      class="popup w-100 position-absolute vh-100 bg-black top-0 start-0 bg-opacity-50 d-flex justify-content-center align-items-center"
+    >
+      <div class="popupForm bg-white w-50 h-25 p-2">
+        </div>
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
