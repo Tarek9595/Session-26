@@ -10,6 +10,7 @@
       integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
       crossorigin="anonymous"
     />
+    <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
     <div class="container">
@@ -68,13 +69,49 @@
         <tbody></tbody>
       </table>
     </div>
-    <div
-      class="popup w-100 position-absolute vh-100 bg-black top-0 start-0 bg-opacity-50 d-flex justify-content-center align-items-center"
-    >
-      <div class="popupForm bg-white w-50 h-25 p-2">
+    <div class="popup">
+      <div class="popupForm">
+        <div class="col-auto">
+          <input
+            type="text"
+            class="form-control"
+            id="changeName"
+            name=""
+            placeholder="Phone Name"
+            required
+          />
+        </div>
+        <div class="col-auto">
+          <input
+            type="number"
+            class="form-control"
+            id="changePrice"
+            name=""
+            placeholder="Phone Price"
+            required
+          />
+        </div>
+        <div class="col-auto">
+          <input
+            type="number"
+            class="form-control"
+            id="changeQty"
+            name=""
+            placeholder="Phone Qty"
+            required
+          />
+        </div>
+        <div class="col-auto changeSubmit">
+          <button
+            type="submit"
+            class="changePhone btn btn-warning mb-3"
+            onclick="changePhone()"
+          >
+            Confirm Changes
+          </button>
         </div>
       </div>
     </div>
-    <script src="main.js"></script>
+    <script src="./main.js"></script>
   </body>
 </html>

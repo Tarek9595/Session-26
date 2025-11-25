@@ -4,6 +4,8 @@ let phoneList = [
   { name: "iPhone 12", price: 600, qty: 7 },
 ];
 let body = document.querySelector("tbody");
+let popup = document.querySelector(".popup");
+let crrIndex = 0;
 
 let showPhones = () => {
   body.innerHTML = "";
@@ -56,10 +58,33 @@ let deletePhone = (index) => {
 };
 
 let editPhone = (index) => {
-  // let editName = confirm("Do you want to edit name ?");
-  // let editPrice = confirm("Do you want to edit price ?");
-  // let editQty = confirm("Do you want to edit qty ?");
-  // if (editName) {
-  //   phoneList[index].name = pr;
-  // }
+  popup.style.display = "flex";
+  crrIndex = index;
+};
+
+let changePhone = () => {
+  popup.style.display = "none";
+  let changeName = document.querySelector("#changeName");
+  let changePrice = document.querySelector("#changePrice");
+  let changeQty = document.querySelector("#changeQty");
+  if (changeName.value) {
+    phoneList[crrIndex].name = changeName.value;
+  } else {
+    phoneList[crrIndex].name = phoneList[crrIndex].name;
+  }
+  if (changePrice.value) {
+    phoneList[crrIndex].price = changePrice.value;
+  } else {
+    phoneList[crrIndex].price = phoneList[crrIndex].price;
+  }
+  if (changeQty.value) {
+    phoneList[crrIndex].qty = changeQty.value;
+  } else {
+    phoneList[crrIndex].qty = phoneList[crrIndex].qty;
+  }
+  changeName.value = "";
+  changePrice.value = "";
+  changeQty.value = "";
+
+  showPhones();
 };
